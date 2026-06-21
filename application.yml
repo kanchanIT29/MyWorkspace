@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: order-service
+  profiles:
+    active: dev
+  webflux:
+    base-path: /api
+  r2dbc:
+    url: r2dbc:h2:mem:///orderdb
+    username: sa
+    password: 
+    pool:
+      max-acquire-time: 2000ms
+      max-idle-time: 30m
+
+server:
+  port: 8080
+  shutdown: graceful
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,info
+  endpoint:
+    health:
+      show-details: when-authorized
