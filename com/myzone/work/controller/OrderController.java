@@ -1,7 +1,7 @@
 package com.myzone.work.controller;
 
-import com.myzone.work.OrderDTO;
-import com.myzone.work.OrderService;
+import com.myzone.work.domain.OrderDTO;
+import com.myzone.work.service.OrderService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

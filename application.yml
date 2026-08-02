@@ -8,7 +8,7 @@ spring:
   r2dbc:
     url: r2dbc:h2:mem:///orderdb
     username: sa
-    password: 
+    password:
     pool:
       max-acquire-time: 2000ms
       max-idle-time: 30m

@@ -1,5 +1,6 @@
-package com.myzone.work;
+package com.myzone.work.repo;
 
+import com.myzone.work.entity.Order;
 import org.springframework.data.r2dbc.repository.Query;
 import org.springframework.data.r2dbc.repository.R2dbcRepository;
 import org.springframework.stereotype.Repository;
