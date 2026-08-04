@@ -3,6 +3,7 @@ package com.myzone.work.service;
 import com.myzone.work.domain.OrderDTO;
 import com.myzone.work.entity.Order;
 import com.myzone.work.repo.OrderRepository;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
@@ -10,6 +11,7 @@ import reactor.core.publisher.Mono;
 import java.time.LocalDateTime;
 
 @Service
+@Slf4j
 public class OrderService {
 
     private final OrderRepository orderRepository;
@@ -54,6 +56,7 @@ public class OrderService {
     }
 
     public Flux<OrderDTO> getAllOrders() {
+        System.out.println("Fetching all orders from the database");
         return orderRepository.findAll()
                 .map(this::toDTO);
     }
